@@ -18,4 +18,3 @@ fn main() {
         println!("WRONG PASSCODE YOU FOOL,FU*CK OFF!");
         std::process::exit(1);
     }
-}
