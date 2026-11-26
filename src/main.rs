@@ -15,6 +15,6 @@ fn main() {
     if entered == RPASSCODE {
         println!("ACCESS GRANTED.WELCOME, ZACCYDREAMER!");
     } else {
-        println!("WRONG PASSCODE YOU FOOL,FU*CK OFF!");
+        println!("WRONG PASSCODE YOU FOOL, FU*CK OFF!");
         std::process::exit(1);
     }
